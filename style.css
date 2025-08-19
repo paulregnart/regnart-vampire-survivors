@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #111;
+  color: #eee;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: #0b0b0b;
+}
+
+#ui {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 8px 12px;
+  pointer-events: none;
+}
+
+#stats {
+  display: flex;
+  gap: 16px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+
+#messages {
+  margin-top: 6px;
+  font-size: 70px;
+  opacity: 0.9;
+  font-weight: bold;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+  padding: 24px;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay h1, .overlay h2 {
+  margin: 0 0 12px 0;
+}
+
+.overlay p {
+  margin: 6px 0;
+}
+
+/* Mobile controls */
+.mobile-only {
+  display: none;
+}
+
+#mobile-pause-btn {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 2px solid #fff;
+  color: #fff;
+  font-size: 24px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+#mobile-pause-btn:active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px), (pointer: coarse) {
+  .mobile-only {
+    display: block;
+  }
+  
+  #stats {
+    font-size: 14px;
+    gap: 12px;
+  }
+  
+  #messages {
+    font-size: 48px;
+  }
+}
+
+

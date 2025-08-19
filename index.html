@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>REGNART mini vampire survivors</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div id="ui">
+      <div id="stats">
+        <span id="time">00:00</span>
+        <span id="health">HP: 100</span>
+        <span id="level">LVL: 1</span>
+        <span id="kills">KILLS: 0</span>
+        <span id="difficulty">DIFF: 1.0x</span>
+      </div>
+      <div id="messages"></div>
+      <button id="mobile-pause-btn" class="mobile-only hidden">⏸️</button>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <div id="start-screen" class="overlay">
+      <h1>REGNART mini vampire survivors</h1>
+      <p id="controls-text">Move with WASD or Arrow keys. Auto-fires at nearest enemy.</p>
+      <p>Collect green orbs to level up. Survive as long as you can.</p>
+      <p id="start-text">Press Space to Start • Press P to Pause</p>
+    </div>
+
+    <div id="pause-screen" class="overlay hidden">
+      <h2>Paused</h2>
+      <p>Press P to resume</p>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <h2>Game Over</h2>
+      <p id="final-stats"></p>
+      <p>Press R to restart</p>
+    </div>
+
+    <script defer src="./main.js"></script>
+  </body>
+  </html>
+
+
